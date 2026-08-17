@@ -1,0 +1,16 @@
+export const THEME = {
+  bg: "#0B0E14",
+  panel: "#10141C",
+  panelAlt: "#0D1017",
+  border: "#1E2530",
+  borderSoft: "#171C26",
+  text: "#C9D1D9",
+  textDim: "#7A8494",
+  textFaint: "#4B5563",
+  amber: "#E3B341",
+  teal: "#56D4C4",
+  rose: "#F0819A",
+  violet: "#B7A6F0",
+  blue: "#79B8FF",
+  green: "#8DD48A",
+};
