@@ -1,7 +1,6 @@
-# Ansh Soni Verma — Portfolio
+# Ansh Soni Verma Portfolio
 
-React + Vite + Tailwind portfolio, styled as a code editor (file tabs, line numbers,
-syntax-highlighted content). Content lives in one place: `src/data/resume.js`.
+A responsive developer portfolio built with React, Vite, Tailwind CSS utilities, and custom CSS. It includes a lightweight CSS 3D hero, responsive navigation, project showcase, and persistent light/dark themes.
 
 ## Run locally
 
@@ -10,53 +9,24 @@ npm install
 npm run dev
 ```
 
-Opens at http://localhost:5173
-
-## Build for production
+Create an optimised production build with:
 
 ```bash
 npm run build
-npm run preview   # sanity-check the build locally
 ```
 
-Output goes to `dist/`.
+## Project structure
 
-## Deploy on Vercel
-
-1. Push this folder to a GitHub repo.
-2. Go to vercel.com → New Project → import the repo.
-3. Framework preset: **Vite**. Build command `npm run build`, output dir `dist` (Vercel
-   detects this automatically).
-4. Deploy.
-
-## Editing content
-
-All resume content (name, stats, skills, experience, projects, education, contact)
-lives in `src/data/resume.js` — edit that file only, no need to touch components.
-
-Colors live in `src/theme.js`.
-
-## Folder structure
-
-```
+```text
 src/
-  main.jsx              # React entry point
-  App.jsx                # assembles all sections
-  theme.js                # color tokens
-  index.css               # tailwind base
-  data/
-    resume.js             # all resume content — edit this
-  components/
-    TabBar.jsx             # top nav styled as editor tabs
-    Hero.jsx
-    Skills.jsx
-    Experience.jsx
-    Projects.jsx
-    Education.jsx
-    Contact.jsx
-    ui/
-      Section.jsx          # section wrapper w/ scroll anchor
-      LineWrap.jsx          # line-numbered code row
-      FileHeader.jsx         # file icon + name header
-      TechPill.jsx            # tech stack badge
+  components/       Reusable UI and layout components
+  constants/        Application-wide static configuration
+  data/             Portfolio content and resume data
+  features/         Page sections grouped by responsibility
+  hooks/            Reusable React hooks
+  utils/            Small framework-independent helpers
+  App.jsx           Application composition
+  index.css         Global design system and responsive styles
 ```
+
+Edit `src/data/resume.js` to update personal details, experience, skills, education, and projects. See [standard.md](./standard.md) for the code flow and contribution conventions.
