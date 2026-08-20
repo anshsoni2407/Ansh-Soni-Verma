@@ -18,12 +18,7 @@ export default function Hero({ onNavigate }) {
           <a href={PROFILE.linkedin} target="_blank" rel="noreferrer"><Linkedin size={18} /> LinkedIn</a>
         </div>
       </div>
-      <div className="hero-art" aria-hidden="true">
-        <div className="orb orb-one" /><div className="orb orb-two" /><div className="orbit orbit-a" /><div className="orbit orbit-b" />
-        <div className="code-cube"><div className="face front">&lt;/&gt;</div><div className="face side">{`{ }`}</div><div className="face top">01</div></div>
-        <div className="chip react">React &#10022;</div><div className="chip node">Node.js</div>
-        <div className="hero-label">FULL STACK<br />DEVELOPER <span>2026</span></div>
-      </div>
+    
     </section>
   );
 }

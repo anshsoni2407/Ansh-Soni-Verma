@@ -8,8 +8,8 @@ export const SKILL_GROUPS = [
   { from: "./tooling", items: ["Git", "GitHub", "GitLab", "Vercel", "Render", "Postman", "Figma", "VS Code"] },
 ];
 export const EXPERIENCE = [
-  { hash: "a1c9f3e", date: "Jan 2026 - Mar 2026", role: "Software Developer Trainee", company: "Acelucid Technologies", lines: ["Built full-stack features with React.js, Node.js, MongoDB", "Designed 10+ RESTful API endpoints with full CRUD operations", "Converted Figma mockups into responsive React components", "Achieved 100% endpoint test coverage before production release"] },
-  { hash: "7e2b81d", date: "Oct 2025 - Jan 2026", role: "Software Developer Intern", company: "Agami Technologies", lines: ["Implemented JWT-based authentication across protected routes", "Built reusable React component library, ~30% faster delivery", "Deployed applications on Vercel and Render", "Reduced average bug resolution time by ~25% via DevTools + logging"] },
+  { hash: "a1c9f3e", date: "Aug 2025 - Jul 2026", role: "Software Developer Engineer", company: "Agami Technologies", lines: ["Built full-stack features with React.js, Node.js, MongoDB", "Designed 10+ RESTful API endpoints with full CRUD operations", "Converted Figma mockups into responsive React components", "Achieved 100% endpoint test coverage before production release"] },
+  { hash: "7e2b81d", date: "Feb 2025 - July 2025", role: "Software Developer Trainee", company: "Brillica Services", lines: ["Implemented JWT-based authentication across protected routes", "Built reusable React component library", "Deployed applications on Vercel and Render", "Reduced average bug resolution time by ~25% via DevTools + logging"] },
   { hash: "4f0a6c2", date: "Mar 2023 - Nov 2024", role: "Subject Matter Expert", company: "Ienergizer Pvt. Ltd.", lines: ["Resolved complex technical queries for end users", "Trained junior team members on process and troubleshooting", "Sharpened cross-functional communication for engineering teams"] },
 ];
 export const PROJECTS = [

@@ -6,7 +6,7 @@ export default function Header({ isDarkTheme, isMenuOpen, onNavigate, onToggleMe
     <header className="nav-shell">
       <nav className="navbar" aria-label="Main navigation">
         <button className="brand" onClick={() => onNavigate("home")} aria-label="Back to home">
-          ASV<i />
+          ANSH<i />
         </button>
         <div className="nav-links">
           {NAVIGATION_ITEMS.map(({ id, label }) => <button key={id} onClick={() => onNavigate(id)}>{label}</button>)}
